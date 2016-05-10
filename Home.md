@@ -28,7 +28,7 @@ Welcome to the BISE.women wiki!
 
 
 ## Elements Integrations
-- Countdown für Studienstart / Start in die Zukunft (e.g. - http://itsalmo.st/#timeforyourfuture)
+- Countdown für Studienstart / Start in die Zukunft (e.g. - http://itsalmo.st/#timeforyourfuture, http://bootstrapious.com/p/landing-page-countdown-template)
 - http://introbar.com/
 - https://www.typeform.com / https://www.tellform.com/
 
