@@ -5,3 +5,5 @@
 ![image](https://raw.githubusercontent.com/soffes/Countdown/master/Support/countdown.gif "Countdown bis Studiumsbeginn // Beginn der Zukunft!")
 ![](https://www.hs-fulda.de/fileadmin/_processed_/csm_Immatrikulation_f1df6be256.png)
 ![image](https://cloud.githubusercontent.com/assets/5909682/15146282/bd2032b4-16ba-11e6-8251-03de55333735.png)
+Video - source: https://www.invisionapp.com/craft
+![image](https://cloud.githubusercontent.com/assets/5909682/15324294/2e25fd46-1c46-11e6-8f28-c8929854db1a.png)
